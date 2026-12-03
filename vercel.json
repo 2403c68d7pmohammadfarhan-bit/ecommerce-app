@@ -3,5 +3,5 @@
   "builds": [
     { "src": "server.js", "use": "@vercel/node", "config": { "includeFiles": ["public/**"] } }
   ],
-  "routes": [{ "src": "/(.*)", "use": "server.js" }]
+  "routes": [{ "src": "/(.*)", "dest": "server.js" }]
 }
